@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Indresh Tomar - AI-Focused Full Stack Engineer Portfolio
 
-## Getting Started
+A production-grade, AI-focused portfolio built with Next.js, Tailwind CSS, and Framer Motion. This project follows strict layout guidelines and a premium dark design system.
 
-First, run the development server:
+## Project Architecture
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This application acts as a high-performance modern web app showcasing system design and implementation skills:
+- **Framework:** Next.js (App Router)
+- **Styling:** Tailwind CSS (v4 standard native CSS setup)
+- **Animations:** Framer Motion (subtle scroll-linked and fade-up animations)
+- **Icons:** Lucide React
+- **Typography:** Inter (via `next/font/google`)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Principles Adhered To:
+- **Stateless APIs & Scalability:** Designed to be stateless, lightweight, and deployable to edge environments.
+- **Strict Layout Design:** Custom spacing tokens, consistent padding (`py-24`, max width containers `max-w-6xl`) enforce a disciplined visual hierarchy.
+- **Aesthetic Guidelines:** Uses a pure `#0B0F19` background and `#111827` cards with subtle white borders (`border-white/10`) to eliminate visual clutter and ensure an airy, minimal, and highly professional engineering presence.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment Instructions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Local Development
 
-## Learn More
+1. Clone the repository and navigate into the project root.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+### Vercel Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. **Push to GitHub**: Make sure the repository is pushed to a Git provider (e.g., GitHub, GitLab).
+2. **Import Project**: Log in to [Vercel](https://vercel.com/) and click **Add New Project**.
+3. **Select Repository**: Select the repository you just pushed.
+4. **Configure Project**:
+   - Framework Preset should automatically be detected as **Next.js**.
+   - Root Directory should be left as default unless specified.
+   - Build Command: `npm run build`
+   - Output Directory: `.next`
+5. **Deploy**: Click the **Deploy** button. Vercel will build the Tailwind variables natively and deploy as an optimized edge application.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## System Design Considerations
 
-## Deploy on Vercel
+As highlighted in the system design section of the application, building AI systems usually requires:
+- Streaming text endpoints to relay API results directly to clients without timing out.
+- A strong caching layer (like Redis) separating the ML inference layer and the fast delivery layer.
+- Persistence mechanisms (MongoDB) to maintain operational history securely.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+These scalable principles are the backbone for transitioning proof-of-concept AI apps into robust production systems.
