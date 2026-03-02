@@ -1,52 +1,132 @@
-# Indresh Tomar - AI-Focused Full Stack Engineer Portfolio
+# Indresh Tomar – AI-Focused Full Stack Engineer Portfolio
 
-A production-grade, AI-focused portfolio built with Next.js, Tailwind CSS, and Framer Motion. This project follows strict layout guidelines and a premium dark design system.
+A production-oriented portfolio built with Next.js, Tailwind CSS, and Framer Motion.  
+This project demonstrates structured layout discipline, system design thinking, and clean frontend architecture.
 
-## Project Architecture
+---
 
-This application acts as a high-performance modern web app showcasing system design and implementation skills:
+## 🔗 Live Demo
+
+https://future-fs-01-sigma-two.vercel.app/
+
+---
+
+## 🏗 Tech Stack
+
 - **Framework:** Next.js (App Router)
-- **Styling:** Tailwind CSS (v4 standard native CSS setup)
-- **Animations:** Framer Motion (subtle scroll-linked and fade-up animations)
+- **Styling:** Tailwind CSS (v4)
+- **Animations:** Framer Motion (subtle scroll & fade effects)
 - **Icons:** Lucide React
-- **Typography:** Inter (via `next/font/google`)
+- **Typography:** Inter (via next/font)
+- **Deployment:** Vercel
 
-### Principles Adhered To:
-- **Stateless APIs & Scalability:** Designed to be stateless, lightweight, and deployable to edge environments.
-- **Strict Layout Design:** Custom spacing tokens, consistent padding (`py-24`, max width containers `max-w-6xl`) enforce a disciplined visual hierarchy.
-- **Aesthetic Guidelines:** Uses a pure `#0B0F19` background and `#111827` cards with subtle white borders (`border-white/10`) to eliminate visual clutter and ensure an airy, minimal, and highly professional engineering presence.
+---
 
-## Deployment Instructions
+## 📐 Architecture Overview
 
-### Local Development
+This project follows a structured layout system and disciplined spacing scale:
 
-1. Clone the repository and navigate into the project root.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
+- Section padding: `py-24 / md:py-32`
+- Max container width: `max-w-6xl`
+- Card system: consistent `rounded-2xl`, `border-white/10`
+- Clean separation of sections using subtle borders
+- Minimal animations to maintain performance and professionalism
 
-### Vercel Deployment
+The goal was to maintain:
 
-1. **Push to GitHub**: Make sure the repository is pushed to a Git provider (e.g., GitHub, GitLab).
-2. **Import Project**: Log in to [Vercel](https://vercel.com/) and click **Add New Project**.
-3. **Select Repository**: Select the repository you just pushed.
-4. **Configure Project**:
-   - Framework Preset should automatically be detected as **Next.js**.
-   - Root Directory should be left as default unless specified.
-   - Build Command: `npm run build`
-   - Output Directory: `.next`
-5. **Deploy**: Click the **Deploy** button. Vercel will build the Tailwind variables natively and deploy as an optimized edge application.
+- Visual rhythm
+- Clear hierarchy
+- Consistent component sizing
+- Scalable layout patterns
 
-## System Design Considerations
+---
 
-As highlighted in the system design section of the application, building AI systems usually requires:
-- Streaming text endpoints to relay API results directly to clients without timing out.
-- A strong caching layer (like Redis) separating the ML inference layer and the fast delivery layer.
-- Persistence mechanisms (MongoDB) to maintain operational history securely.
+## 🧠 System Design Focus
 
-These scalable principles are the backbone for transitioning proof-of-concept AI apps into robust production systems.
+The portfolio highlights architectural thinking including:
+
+- Stateless API design
+- Production-ready AI integration patterns
+- Separation between inference layer and delivery layer
+- Caching and scalability considerations
+- Persistence strategies (MongoDB-ready architecture)
+
+These principles reflect the transition from proof-of-concept AI apps to scalable production systems.
+
+---
+
+## 📁 Project Structure
+
+app/
+components/
+lib/
+models/
+public/
+styles/
+
+- `app/` – Routes & layout structure
+- `components/` – Modular UI components
+- `lib/` – Utility and configuration logic
+- `models/` – Database schemas
+- `public/` – Static assets
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env.local` file in the project root:
+
+EMAIL_USER=your_email@gmail.com
+
+EMAIL_PASS=your_app_password
+
+For production (Vercel): add these variables in:
+
+Project Settings → Environment Variables
+Add the same keys (`EMAIL_USER`, `EMAIL_PASS`) securely.
+
+---
+
+## 🚀 Local Development
+
+Clone the repository:
+git clone https://github.com/IndreshTomar02/FUTURE_FS_01.git
+cd FUTURE_FS_01
+
+
+Install dependencies:
+npm install
+
+Start development server:
+npm run dev
+
+---
+
+## 🌐 Deployment (Vercel)
+
+1. Push repository to GitHub.
+2. Import the repository in Vercel.
+3. Ensure environment variables are configured.
+4. Deploy.
+
+No custom build configuration is required for standard Next.js deployment.
+
+---
+
+## 🎯 Purpose
+
+This portfolio represents:
+
+- AI-focused full stack engineering
+- Clean system design principles
+- Scalable web architecture mindset
+- Production-first development thinking
+
+It is designed to reflect readiness for:
+
+- GenAI engineering roles
+- Backend engineering roles
+- Research-focused internships
+- AI product development environments
+
+
